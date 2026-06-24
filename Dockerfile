@@ -10,4 +10,6 @@ RUN apt update && apt  install nodejs -y
 
 EXPOSE 8080
 
-ENTRYPOINT ["node", "app.js"]
+CMD ["node", "app.js"]
+
+
